@@ -18,7 +18,7 @@ Use **`Start wifirecon (console).cmd`** instead when you want the log visible.
 If you skip setup and launch straight away, the launcher notices and sets itself
 up first.
 
-**The one prerequisite** is Python 3.10 or newer with "Add python.exe to PATH"
+**The one prerequisite** is Python 3.11 or newer with "Add python.exe to PATH"
 ticked during installation. Setup tells you if it is missing and where to get it.
 It is only needed to run from source — a built executable has it inside.
 
@@ -117,7 +117,7 @@ start when you sign in.
 
 ## Prerequisite
 
-Python 3.10 or newer, with **Add python.exe to PATH** ticked during install.
+Python 3.11 or newer, with **Add python.exe to PATH** ticked during install.
 Only needed to build or run from source — the finished exe has it baked in.
 
 ```powershell

@@ -87,7 +87,7 @@ own window.
 Use **`Start wifirecon (console).cmd`** instead when you want the log visible
 while it runs. Same application; the console stays open and prints everything.
 
-The one prerequisite is **Python 3.10 or newer with "Add python.exe to PATH"
+The one prerequisite is **Python 3.11 or newer with "Add python.exe to PATH"
 ticked** during installation. Setup tells you if it is missing and where to get
 it. It is only needed to run from source — a built executable has Python inside
 it.

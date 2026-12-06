@@ -20,7 +20,7 @@ The self-checks use synthetic data and offscreen Qt. Hardware diagnostics are
 separate: `python -m app --doctor` can fail when Wi-Fi is off or no adapter is
 present, so it is not a CI gate.
 
-CI checks Linux and Windows with Python 3.10 and 3.14, and builds a Windows
+CI checks Linux and Windows with Python 3.11 and 3.14, and builds a Windows
 folder package. Download the `wifirecon-windows` artifact from a successful
 Actions run. Extract the artifact, then extract the application ZIP inside it.
 Keep `wifirecon.exe` alongside its `_internal` folder.

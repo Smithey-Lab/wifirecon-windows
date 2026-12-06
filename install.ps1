@@ -34,7 +34,7 @@ foreach ($candidate in $candidates) {
     try {
         $version = & $candidate.exe @($candidate.args + '--version') 2>&1 | Out-String
         if ($version -match 'Python (\d+)\.(\d+)') {
-            if ([int]$Matches[1] -eq 3 -and [int]$Matches[2] -ge 10) {
+            if ([int]$Matches[1] -eq 3 -and [int]$Matches[2] -ge 11) {
                 $python = $candidate.exe
                 $pythonArgs = $candidate.args
                 Say ("Found " + $version.Trim()) 'Green'
@@ -46,7 +46,7 @@ foreach ($candidate in $candidates) {
     } catch { }
 }
 if (-not $python) {
-    Say "Python 3.10 or newer is required." 'Red'
+    Say "Python 3.11 or newer is required." 'Red'
     Say "Install it from https://www.python.org/downloads/ and tick 'Add python.exe to PATH'."
     exit 1
 }

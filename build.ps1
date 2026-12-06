@@ -60,12 +60,12 @@ foreach ($candidate in @(
     if ($python) { break }
     if (-not (Get-Command $candidate.exe -ErrorAction SilentlyContinue)) { continue }
     $v = & $candidate.exe @($candidate.args + '--version') 2>&1 | Out-String
-    if ($v -match 'Python (\d+)\.(\d+)' -and [int]$Matches[1] -eq 3 -and [int]$Matches[2] -ge 10) {
+    if ($v -match 'Python (\d+)\.(\d+)' -and [int]$Matches[1] -eq 3 -and [int]$Matches[2] -ge 11) {
         $python = $candidate.exe; $pythonArgs = $candidate.args
         Say ("Using " + $v.Trim()) 'Green'; break
     }
 }
-if (-not $python) { Say "Python 3.10 or newer is required." 'Red'; exit 1 }
+if (-not $python) { Say "Python 3.11 or newer is required." 'Red'; exit 1 }
 
 # --- build environment -----------------------------------------------------
 $venv = Join-Path $root '.buildenv'
