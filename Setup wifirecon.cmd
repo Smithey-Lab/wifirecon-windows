@@ -21,7 +21,7 @@ for %%C in ("py -3" "python" "python3") do (
     if not errorlevel 1 (
       for /f "tokens=2" %%V in ('%%~C --version 2^>^&1') do (
         for /f "tokens=1,2 delims=." %%A in ("%%V") do (
-          if %%A GEQ 3 if %%B GEQ 10 set "PYCMD=%%~C"
+          if %%A GEQ 3 if %%B GEQ 11 set "PYCMD=%%~C"
         )
       )
     )
@@ -29,7 +29,7 @@ for %%C in ("py -3" "python" "python3") do (
 )
 
 if not defined PYCMD (
-  echo   Python 3.10 or newer is required and was not found.
+  echo   Python 3.11 or newer is required and was not found.
   echo.
   echo   Install it from https://www.python.org/downloads/
   echo   IMPORTANT: tick "Add python.exe to PATH" during installation.

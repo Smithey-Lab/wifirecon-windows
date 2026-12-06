@@ -65,7 +65,7 @@ cd wifirecon-win
 cmd /c "Setup wifirecon.cmd"
 ```
 
-Python 3.10 or newer is required. Setup installs dependencies into `.venv`.
+Python 3.11 or newer is required. Setup installs dependencies into `.venv`.
 Then double-click `wifirecon.vbs` (or use `Start wifirecon (console).cmd`).
 
 For a packaged build, download the `wifirecon-windows` artifact from a successful

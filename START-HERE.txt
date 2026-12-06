@@ -18,7 +18,7 @@ That is the whole thing. Setup only ever needs doing once.
 WHAT YOU NEED FIRST
 -------------------------------------------------------------------
 
-  Python 3.10 or newer, with "Add python.exe to PATH" ticked during
+  Python 3.11 or newer, with "Add python.exe to PATH" ticked during
   installation.  https://www.python.org/downloads/
 
   A wireless adapter. An external one is better. Nothing is scanned

@@ -59,12 +59,12 @@ def check_python() -> Check:
             f"Packaged build, Python {platform.python_version()} embedded",
         )
     version = sys.version_info
-    if version >= (3, 10):
+    if version >= (3, 11):
         return Check("Python", "ok", f"{platform.python_version()} ({sys.executable})")
     return Check(
         "Python", "fail",
         f"{platform.python_version()} is too old",
-        "Install Python 3.10 or newer from python.org.",
+        "Install Python 3.11 or newer from python.org.",
     )
 
 
